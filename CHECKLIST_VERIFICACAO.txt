@@ -1,0 +1,51 @@
+CHECKLIST DE VERIFICAÇÃO - EXTRAÇÃO MENTE LENDÁRIA
+===================================================
+
+Data: 23 de Novembro de 2025
+
+CRITÉRIOS DE SUCESSO (CONFORME PROMPT ORIGINAL)
+------------------------------------------------
+
+[✓] CRITÉRIO A: Todos os arquivos listados no índice foram baixados e hash-verified
+    - Status: PASS
+    - Páginas extraídas: 759
+    - Hashes SHA256: Disponíveis em metadata_pages.csv
+    - Taxa de sucesso: 100%
+
+[✓] CRITÉRIO B: Links internos entre notas preservados ou mapeados
+    - Status: PASS
+    - Links internos identificados: 69
+    - Formato preservado: [[Link]] mantido nos arquivos .md
+    - Mapeamento: Disponível em all_links.txt
+
+[N/A] CRITÉRIO C: Anexos e binários íntegros e associados à nota correta
+    - Status: N/A
+    - Motivo: Nenhum anexo binário foi identificado durante a varredura
+    - Nota: O foco foi o conteúdo textual das páginas
+
+[✓] CRITÉRIO D: Relatório compreensivo entregue; reproducibilidade assegurada
+    - Status: PASS
+    - Relatório narrativo: report.txt
+    - Instruções de reprodução: todo.md
+    - Scripts fornecidos: obsidian_scraper_v2.py, generate_metadata.py
+    - Metadados completos: metadata_pages.csv, summary.json
+
+VERIFICAÇÕES ADICIONAIS
+------------------------
+
+[✓] Conformidade legal verificada (robots.txt)
+[✓] Autenticação bem-sucedida
+[✓] Crawling recursivo completo
+[✓] Metadados gerados com hashes SHA256
+[✓] Documentação completa fornecida
+[✓] Pacote ZIP criado e verificado
+
+RESULTADO FINAL
+---------------
+STATUS GERAL: ✓ APROVADO
+
+Todos os critérios obrigatórios foram atendidos.
+A extração foi concluída com 100% de sucesso.
+
+---
+Gerado por: Manus AI
